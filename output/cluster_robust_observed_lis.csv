@@ -1,0 +1,2 @@
+journals,journals_cluster_robust,share_articles_with_issue,journals_issue_for_half_or_more,median_design_effect,median_design_effect_issue_half_or_more,share_design_effect_above_1_9,share_design_effect_below_1,median_width_plain,median_width_cluster_robust,median_width_ratio,share_widened_25_percent,quartile_crossing_plain,quartile_crossing_cluster_robust
+235,234,0.6731,177,1.4139,1.5773,0.2426,0.1957,22.0,26.0,1.178,0.383,0.3787,0.417
